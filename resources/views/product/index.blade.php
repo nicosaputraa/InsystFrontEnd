@@ -11,7 +11,7 @@
     </div>
 
 <table class="table table-striped" id="productTable">
-    <thead class="table-dark text-center">  {{-- CENTER semua header --}}
+    <thead class="table-dark text-center"> 
         <tr>
             <th class="text-center">ID</th>
             <th class="text-center ">Nama</th>
